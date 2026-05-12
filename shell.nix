@@ -11,6 +11,7 @@ pkgs.mkShell {
     ccache
 
     alsa-lib
+    avahi
     flatbuffers
     freetds
     gtk3
@@ -21,6 +22,7 @@ pkgs.mkShell {
     libjpeg_turbo
     libx11
     mariadb-connector-c
+    mdns
     mesa
     openssl
     pipewire
